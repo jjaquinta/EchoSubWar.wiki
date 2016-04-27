@@ -8,7 +8,7 @@ And test uses it to verify the skill.
 This process is fully documented in [our best selling book](http://www.amazon.com/How-Program-Amazon-Echo-Development-ebook/dp/B011J6AP26).
 
 * [Launch 1](DialogLaunch1)
-* Launch 2
+* [Launch 2](DialogLaunch2)
 * Launch 3
 * Launch 4
 * [Game Start](DialogGameStart)

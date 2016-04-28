@@ -9,6 +9,6 @@ This process is fully documented in [our best selling book](http://www.amazon.co
 
 * [Launch 1](DialogLaunch1)
 * [Launch 2](DialogLaunch2)
-* Launch 3
-* Launch 4
+* [Launch 3](DialogLaunch3)
+* [Launch 4](DialogLaunch4)
 * [Game Start](DialogGameStart)

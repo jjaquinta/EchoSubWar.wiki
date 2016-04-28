@@ -1,4 +1,4 @@
-## This is what happens the first time a user launches the skill
+## This is what happens the second time a user launches the skill
 
 **U**: Alexa, open Sub War
 

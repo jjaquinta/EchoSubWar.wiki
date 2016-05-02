@@ -26,4 +26,6 @@ Are you ready to launch?
 
 **U**: No
 
-**A**: Would you like me to tell you about the ship, about combat, consult the leaderboard, or are you ready to launch? 
+**A**: Would you like me to tell you about the ship, about combat, consult the leaderboard, or are you ready to launch
+
+![](https://raw.githubusercontent.com/jjaquinta/EchoSubWar/master/Launch1.png)

@@ -11,3 +11,5 @@
 **U**: Call me Diana
 
 **A**: Will do, Captain Diana. Would you like me to tell you about the ship, about combat, consult the leaderboard, or are you ready to launch? 
+
+![](https://raw.githubusercontent.com/jjaquinta/EchoSubWar/master/Launch2.png)

@@ -1,0 +1,5 @@
+The persistence model for the application could be looked at either as a layer or as a pattern. So this is covered separately.
+
+Like a layer, all I/O is conducted through a single class “IOLogic”. However, unlike the canonical layers, there isn’t a single entry point. Rather each data object that may be persisted has its own commands for loading and storing it. 
+
+The “IOLogic” class itself does not do the I/O directly. It proxies that through a handler class with much the same interface. This is done to isolate the method of storage from the rest of the code. As the intention is that this is to be deployed to an Elastic Beanstalk instance on the Amazon cloud, DynamoIO is the preferred storage mechanism. However, it may be deployed elsewhere in the future, and it is good design to reserve the right to change that later. Additionally, for testing purposes, we would not want to set up a parallel data store just for testing, and we wouldn’t run to run against the production data store. So being able to swap in a store just for testing, that only persists the data in memory, is very advantageous.

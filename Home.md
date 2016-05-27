@@ -17,4 +17,4 @@ TsaTsaTzu is entering SubWar into the hackster.io Alexa contest. Since we're ver
 * [Layer 2 – Audio Logic](AudioLogic)
 * [Layer 3 – Alexa Logic](AlexaLogic)
 * [Test Driven Development](TestDrivenDevelopment)
-* Javadoc. The Javadoc for the source code can be found [here](http://tsatsatzu.elasticbeanstalk.com/subwar/doc/).
+* [Javadoc](http://tsatsatzu.elasticbeanstalk.com/subwar/doc/).

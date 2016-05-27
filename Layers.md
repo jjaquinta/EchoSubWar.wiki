@@ -1,0 +1,15 @@
+Small and simple skills can be easily contained in a simple responsive structure. Often within a single source code file itself. But as your skill increases in complexity, this model no longer works. Additionally, if you are going to invest significantly in a skill, you will probably also want to make it available in multiple interfaces. If this is your aim from the start, it is a good idea to break the skill down into different architectural layers.
+
+For SubWar we have used a three layer approach. Each layer will be covered in detail in a subsequent article. But at this point it makes sense to give a general overview of how the layers are managed.
+
+Each layer only depends on the layer directly beneath them. Since each layer is presenting the interface in a different light, it makes sense that everything they need should be included in the interface presented to them.
+
+ A layer is only accessed through a single entry point. This makes code dependencies clear. I also allows for separation 
+where needed. If each layer was to be run on a different machine, or in its own process having a single entry point forms a natural point of entry. It may be that the consumer of one layer, in a different configuration, may not be a straight function call, but would be via a REST API or specialized protocol. By limiting access through a single point, this can be easily deployed later.
+
+Data objects of a lower layer may be returned and read by higher layers, they should be treated as invariant and not changed. All desired changes must be enacted via call the owning layer’s API. Since we wish to retain the option of separating the layers, this is necessary.
+
+The lowest layer is the game layer. This is where the basic game logic and data model lives. It Is the core of the game, and depends on no other layers. This is where the rules of the game are defined, and actions are resolved. As it is a multi-player interactive game, that allows us to control all of the game logic at this point. Also, from a security point of view, we can enforce the rules in one place and prevent exploits.
+
+The middle layer is the audio interaction layer. The game layer takes commands and returns status in terms of data objects. It is the audio interaction layer’s job to, for inbound requests, accept commands given in language terms, and the render results as text that can be spoken.  Whereas the commands received by the game layer are atomic and independent, it is in the audio interaction model that the human involvement is taken into account. It may take several conversational interactions with a player to determine game move. So conversational state is maintained at this level.
+The topmost layer is the Alexa layer. Here is contained the specifics of the Alexa interface. They are translated into a form suitable for the audio interaction layer, and the response of the audio layer is converted into Alexa terms. This isolates deeper layers from changes to the Alexa API. It also keeps our options open should we wish to also present this application to another audio interface.

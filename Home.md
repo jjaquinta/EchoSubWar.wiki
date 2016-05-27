@@ -1,18 +1,11 @@
 # Echo Sub War
 
-## Idealized Dialogs
-The design process followed by TsaTsaTzu is to create a number of "idealized dialogs". 
-This is used by the design team to synthesize the interaction model for the skill.
-It is used by development as guide to how to code the skill.
-And test uses it to verify the skill.
-This process is fully documented in [our best selling book](http://www.amazon.com/How-Program-Amazon-Echo-Development-ebook/dp/B011J6AP26).
+## Introduction
 
-* [Launch 1](DialogLaunch1)
-* [Launch 2](DialogLaunch2)
-* [Launch 3](DialogLaunch3)
-* [Launch 4](DialogLaunch4)
-* [Pre Game](DialogPreGame)
-* [Game Start](DialogGameStart)
+SubWar is a multi-player game where you take the role of the commander of a Marvel Class hunter/killer submarine. You hunt, and are hunted by, other submarines as you patrol the Acton straits. 
 
-## Javadoc
-The Javadoc for the source code can be found [here](http://tsatsatzu.elasticbeanstalk.com/subwar/doc/).
+TsaTsaTzu is entering SubWar into the hackster.io Alexa contest. Since we're very keen on seeing more sophisticated and non-trivial skills being developed for the Alexa platform, we are opening up the project to the community. During the development process the code and documentation will be open to observation. By contest rules we will not be taking code submissions. Once the entry has been submitted, the project will be opened for community participation. You can submit improvements to the project or even clone it and produce your own version. Since the code is structured to allow for other interfaces, you can create your own front end to it as well, via Alexa, Web, Mobile or whatever you like. TsaTsaTzu will continue to maintain the server for the main branch of the code.
+
+## Contents
+* [Idealized Dialogs](Idealized Dialogs)
+* Javadoc. The Javadoc for the source code can be found [here](http://tsatsatzu.elasticbeanstalk.com/subwar/doc/).
